@@ -1,0 +1,10 @@
+# APIキー（絶対公開しない）
+.env
+
+# Pythonのゴミファイル
+__pycache__/
+*.pyc
+
+# 仮想環境
+.venv/
+venv/
